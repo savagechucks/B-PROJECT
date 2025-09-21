@@ -1,0 +1,248 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  height: 100%;
+  width: 100vw;
+  background-color: hsl(227, 75%, 14%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.all {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.a {
+  border-radius: 17px;
+  width: 80%;
+  height: 50.9px;
+  background-color:hsl(225, 23%, 24%);
+  margin: 40px;
+  /* margin-left: 140px;
+  margin-right: 140px; */
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  color: hsl(200, 60%, 99%);
+  gap: 10px;
+}
+
+.sun {
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  padding: 8px;
+  background-color: hsl(226, 11%, 37%);
+}
+
+.b {
+  width: 80%;
+  margin: 40px;
+  margin-left: 140px;
+  margin-right: 140px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.h1 {
+  color: hsl(200, 60%, 99%);
+}
+
+.btn-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.filter-btn {
+  background-color: hsl(225, 23%, 24%);
+  font-size: 1rem;
+  text-transform: capitalize;
+  margin: 0 0.5rem;
+  letter-spacing: 1px;
+  border-radius: 18px;
+  padding: 0.375rem 0.75rem;
+  color: hsl(217, 61%, 90%);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+
+
+.section-center {
+  width: 80%;
+  margin: 10px;
+  margin-left: 140px;
+  margin-right: 140px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+
+
+.cc {
+  border: 0.01px solid hsl(0, 0%, 44%);
+  border-radius: 20px;
+  background-color:  hsl(226, 25%, 17%);
+  padding: 10px;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.c1 {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  gap: 12px;
+  /* margin-left: 17px; */
+width: 90%;
+}
+
+
+
+.cb {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 5px;
+  margin: 5px;
+}
+
+.tt {
+  color: hsl(200, 60%, 99%);
+  font-size: 16px;
+}
+
+.pp {
+  color: hsl(0, 0%, 78%);
+  font-size: 14px;
+}
+
+.c2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 87%;
+}
+
+.rem {
+  border: 1px solid hsl(226, 11%, 37%);
+  border-radius: 60px;
+  padding: 6px;
+  width: 30%;
+  text-align: center;
+  color: hsl(0, 0%, 78%);
+  cursor: pointer;
+}
+
+
+.outterDiv {
+  border-radius: 100px;
+  width: 15%;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  border: 1px solid hsl(226, 11%, 37%);
+  background-color: hsl(226, 11%, 37%); /* Default inactive background */
+  transition: background-color 0.3s ease;
+}
+
+.outterDiv:hover {
+  opacity: 0.8;
+}
+
+.outterInactive {
+  background-color: hsl(226, 11%, 37%);
+}
+
+.outterActive {
+  background-color: hsl(3, 86%, 64%);
+}
+
+
+
+/* Base inner circle styles */
+.innerDiv {
+  width: 50%;
+  border: 0.5px solid hsl(226, 11%, 37%);
+  border-radius: 100px;
+  height: 100%;
+  background-color: hsl(0, 0%, 90%); /* Default inactive inner background */
+  transition: all 0.3s ease; /* Smooth transition for movement and color */
+}
+/* Active state for inner div */
+.innerActive {
+  background-color: hsl(200, 60%, 99%);
+  margin-left: 50%; /* Moves to the right when active */
+}
+
+.innerInactive {
+  background-color: hsl(200, 60%, 99%);
+} 
+
+
+
+/* Optional: Make it more responsive */
+@media (max-width: 768px) {
+  .outterDiv {
+    width: 20%; /* Slightly wider on mobile */
+  }
+}
+
+
+
+
+
+/* .outterDiv {
+  border-radius: 100px;
+  width: 30px;
+}
+
+.outterActive {
+  background-color: hsl(3, 86%, 64%);
+}
+
+
+
+.innerDiv {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.innerActive {
+  background-color: hsl(200, 60%, 99%);
+  margin-left: 14px;
+}
+
+.innerInactive {
+  background-color: hsl(200, 60%, 99%);
+} */
