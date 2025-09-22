@@ -121,7 +121,7 @@ function displayDataItems(dataItems) {
           </div>
           <div class="c2">
               <div class="rem">
-                <button>Remove</button>
+                <button class="btn">Remove</button>
               </div>
               
               <div class="outterDiv ${outterClass}">
