@@ -6,32 +6,39 @@
     <title>Browser extensions manager UI</title>
     <link rel="stylesheet" href="./b.css" />
     <link rel="stylesheet" href="/assets/images/favicon-32x32.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@550&family=Roboto:wdth@75..100&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <div class="all">
-      <div class="a">
+      <div id="section-a" class="a">
         <div class="logo">
-          <img
-            src="./assets/images/Screenshot from 2025-07-21 15-48-19.svg"
-            alt=""
-          />
-          <h1>Extensions</h1>
+          <img src="./assets/images/logo.svg" alt="" />
         </div>
 
-        <div class="sun">
-          <img src="./assets/images/icon-sun.svg" alt="icon-sun" />
-        </div>
+        <button class="moon-sun">
+          <img id="icon" src="./assets/images/icon-moon.svg" alt="icon-sun" />
+        </button>
+
+        <!-- <div class="moon">
+          <img src="./assets/images/icon-moon.svg" alt="">
+        </div> -->
       </div>
 
       <div class="b">
-        <div class="h1">
+        <div id="hEx" class="text">
           <h1>Extensions List</h1>
         </div>
 
         <div class="btn-container">
-          <!-- <button class="filter-btn" type="button" data-id="all">all</button>
-          <button class="filter-btn" type="button" data-id="active">active</button>
-          <button class="filter-btn" type="button" data-id="inactive">inactive</button> -->
+          <!-- <button id="filterbtns"  class="filter-btn" type="button" data-id="all">all</button>
+          <button id="filterbtns"  class="filter-btn" type="button" data-id="active">active</button>
+          <button id="filterbtns"  class="filter-btn" type="button" data-id="inactive">inactive</button> -->
         </div>
       </div>
 
