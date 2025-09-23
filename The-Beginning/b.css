@@ -4,14 +4,30 @@
   padding: 0;
 }
 
+/* Light Mode(Default) */
 body {
-  height: 100%;
-  width: 100vw;
-  background-color: hsl(227, 75%, 14%);
   display: flex;
   justify-content: center;
   align-items: center;
+  height: 100%;
+  width: 100vw;
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 550;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+  background-color: hsl(219, 50%, 92%);
+  color: #000000;
+  transition: background-color 0.5s, color 0.5s; /* Smooth transition */
 }
+/*  Dark Mode*/
+.body-dark-mode {
+  background-color: hsl(227, 75%, 14%);
+  color: #000000;
+}
+
+
 
 .all {
   width: 90%;
@@ -21,34 +37,49 @@ body {
   justify-content: space-around;
 }
 
+
+/* Light Mode(default) */
 .a {
   border-radius: 17px;
   width: 80%;
   height: 50.9px;
-  background-color: hsl(225, 23%, 24%);
+  background-color: hsl(200, 60%, 99%);
   margin: 40px;
-  /* margin-left: 140px;
-  margin-right: 140px; */
   padding: 30px;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
+
+/* Dark Mode */
+.a-dark-mode {
+  background-color: hsl(225, 23%, 24%);
+  color: #ccc;
+}
+
+
+
 .logo {
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  color: hsl(200, 60%, 99%);
   gap: 10px;
 }
 
-.sun {
+/* light mode */
+.moon-sun {
   display: flex;
   align-items: center;
   border-radius: 10px;
   padding: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Dark mode */
+.moon-sun-dark-mode {
   background-color: hsl(226, 11%, 37%);
 }
 
@@ -61,10 +92,19 @@ body {
   flex-direction: row;
   justify-content: space-between;
 }
+/* light Mode (default) */
+.text {
+   color: hsl(227, 75%, 14%);
+   font-size: 1.4rem;
+   font-weight: 900;
+}
 
-.h1 {
+/* Dark Mode */
+
+.text-dark-mode {
   color: hsl(200, 60%, 99%);
 }
+
 
 .btn-container {
   display: flex;
@@ -73,17 +113,32 @@ body {
   justify-content: center;
 }
 
+/* Light Mode */
+
 .filter-btn {
-  background-color: hsl(225, 23%, 24%);
+  background-color: hsl(200, 60%, 99%);
+  background: transparent;
   font-size: 1rem;
+  font-weight: 900;
   text-transform: capitalize;
   margin: 0 0.5rem;
   letter-spacing: 1px;
   border-radius: 18px;
   padding: 0.375rem 0.75rem;
-  color: hsl(217, 61%, 90%);
+  color: hsl(227, 75%, 14%);
   cursor: pointer;
   transition: var(--transition);
+}
+
+
+/* Dark Mode */
+.filter-btn-dark-mode {
+  background-color: hsl(225, 23%, 24%);
+  color: hsl(217, 61%, 90%);
+}
+
+.filter-btn:hover {
+  background-color: red;
 }
 
 .section-center {
@@ -96,16 +151,24 @@ body {
   gap: 10px;
 }
 
+/* Light Mode */
 .cc {
   border: 0.01px solid hsl(0, 0%, 44%);
   border-radius: 20px;
-  background-color: hsl(226, 25%, 17%);
+  background-color: hsl(200, 60%, 99%);
   padding: 10px;
   height: 180px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
+}
+
+
+/* Dark Mode */
+.cc-dark-mode {
+  border: 0.01px solid hsl(0, 0%, 44%);
+  background-color: hsl(226, 25%, 17%);
 }
 
 .c1 {
@@ -124,13 +187,28 @@ body {
   margin: 5px;
 }
 
+
+/* Light Mode */
 .tt {
+  color: hsl(227, 75%, 14%);
+  font-size: 16px;
+  font-weight: 900;
+}
+/* Dark Mode */
+.tt-dark-mode {
   color: hsl(200, 60%, 99%);
   font-size: 16px;
 }
 
+/* Light Mode */
 .pp {
-  color: hsl(0, 0%, 78%);
+  color: hsl(227, 75%, 14%);
+  font-size: 14px;
+  font-weight: 900;
+}
+/* Dark Mode */
+.pp-dark-mode {
+  color: hsl(200, 60%, 99%);
   font-size: 14px;
 }
 
@@ -142,27 +220,32 @@ body {
   width: 87%;
 }
 
-.rem {
-  /* border: 1px solid hsl(226, 11%, 37%);
-  border-radius: 60px; */
+.rem { 
   padding: 6px;
   width: 30%;
   text-align: center;
   color: hsl(0, 0%, 78%);
 }
 
+/* Light Mode */
 .btn {
-  background-color: hsl(225, 23%, 24%);
+  background-color: hsl(200, 60%, 99%);
   font-size: 1rem;
+  font-weight: 900;
   letter-spacing: 1px;
   border-radius: 18px;
   padding: 0.375rem 0.75rem;
-  color: hsl(217, 61%, 90%);
+  color: hsl(227, 75%, 14%);
   cursor: pointer;
   transition: var(--transition);
-
-
 }
+
+
+/* Dark Mode */
+.btn-dark-mode {
+  background-color: hsl(225, 23%, 24%);
+  color: hsl(217, 61%, 90%);
+} 
 
 .outterDiv {
   border-radius: 100px;
