@@ -139,6 +139,7 @@ body {
 
 .filter-btn:hover {
   background-color: red;
+  color: white;
 }
 
 .section-center {
